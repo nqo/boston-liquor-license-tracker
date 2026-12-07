@@ -1566,5 +1566,21 @@
         "file_name": "Voting%20Minutes%2010-29-26.docx.pdf",
         "granted_date": "2026-10-28",
         "granted_file": "Voting%20Minutes%2010-29-26.docx.pdf"
+    },
+    {
+        "index": 99,
+        "entity_number": "23",
+        "business_name": "Al-Kar LLC",
+        "dba_name": "Cafe La Paz",
+        "address": "101 S Huntington Ave, Jamaica Plain, MA 02130",
+        "zipcode": "02130",
+        "license_number": "LB-638923",
+        "status": "Granted",
+        "alcohol_type": "Wines and Malt Beverages",
+        "minutes_date": "2026-11-18",
+        "application_expiration_date": null,
+        "file_name": "11-19-26%20Voting%20Minutes.docx_0.pdf",
+        "granted_date": "2026-11-18",
+        "granted_file": "11-19-26%20Voting%20Minutes.docx_0.pdf"
     }
 ]
